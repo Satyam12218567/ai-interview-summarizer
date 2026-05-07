@@ -34,7 +34,7 @@ What didn’t:
 ## Iteration 3 (Final)
 
 Prompt:
-(Your final prompt from code)
+( final prompt from code)
 
 What worked:
 - Output became structured and specific
